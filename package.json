@@ -1,0 +1,17 @@
+{
+  "name": "design-md-gui",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "build:core": "npm run build -w design-md-core",
+    "dev": "npm run dev -w design-md-app",
+    "test": "npm run test -w design-md-core"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
